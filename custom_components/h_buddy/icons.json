@@ -1,0 +1,6 @@
+{
+  "entity": {
+    "button": { "talk": { "default": "mdi:account-voice" } },
+    "switch": { "microphones": { "default": "mdi:microphone", "state": { "off": "mdi:microphone-off" } } }
+  }
+}

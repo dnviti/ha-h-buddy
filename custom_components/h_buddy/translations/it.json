@@ -1,0 +1,143 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configura H-Buddy",
+        "description": "Qui non c'è nulla da scrivere. Dopo, apri H-Buddy in Dispositivi e servizi e scegli **Aggiungi altoparlante** per abbinare ogni H-Buddy con il codice che mostra sulla sua pagina."
+      }
+    },
+    "abort": {
+      "already_configured": "H-Buddy è già configurato. Aprilo in Dispositivi e servizi e scegli Aggiungi altoparlante.",
+      "single_instance_allowed": "H-Buddy è già configurato. Aprilo in Dispositivi e servizi e scegli Aggiungi altoparlante."
+    }
+  },
+  "config_subentries": {
+    "speaker": {
+      "entry_type": "Altoparlante",
+      "initiate_flow": {
+        "user": "Aggiungi altoparlante",
+        "reconfigure": "Modifica altoparlante"
+      },
+      "step": {
+        "user": {
+          "title": "Abbina un H-Buddy",
+          "description": "Apri la pagina di H-Buddy, scrivi l'indirizzo di questo Home Assistant, avvia l'abbinamento e scrivi qui il codice che mostra. Il codice vale 5 minuti.",
+          "data": { "code": "Codice di 6 cifre" },
+          "data_description": { "code": "Compare sulla pagina di H-Buddy quando avvii l'abbinamento. Gli spazi non contano." }
+        },
+        "assistant": {
+          "title": "Nome e assistente",
+          "description": "Scegli chi risponde. Tutto ciò che si dice dopo la parola di attivazione va a questo assistente.",
+          "data": { "name": "Nome", "assistant": "Assistente" },
+          "data_description": {
+            "name": "Il nome del dispositivo in Home Assistant, per esempio H-Buddy cucina.",
+            "assistant": "Assist è già in Home Assistant. Gli altri compaiono qui quando la loro integrazione supporta H-Buddy."
+          }
+        },
+        "pipeline": {
+          "title": "Pipeline di Assist",
+          "description": "**Chiunque sia nella stanza può usare ciò che Assist può comandare.** H-Buddy non riconosce chi parla, e Assist esegue i comandi senza chiedere conferma. Controlla l'elenco in Impostazioni → Assistenti vocali → Esponi.",
+          "data": { "pipeline": "Pipeline" },
+          "data_description": { "pipeline": "Servono la sintesi e il riconoscimento vocale. Preferita segue la scelta fatta in Impostazioni → Assistenti vocali." }
+        },
+        "permissions": {
+          "title": "Permessi",
+          "description": "**{speaker}**, con {assistant}.\n\n**Chiunque sia nella stanza può usare ciò che lasci acceso.** H-Buddy non riconosce chi parla. Le modifiche valgono da subito, anche se è collegato.",
+          "data": {
+            "commands": "Comandi",
+            "cameras": "Telecamere",
+            "archive_read": "Archivio: lettura",
+            "archive_edit": "Archivio: modifica",
+            "private_data": "Dati riservati ad alta voce",
+            "internet": "Ricerca su internet"
+          },
+          "data_description": {
+            "commands": "Comandare la casa: luci, ma anche porte, serrature, allarme, scene e script, per quanto l'assistente lo permette.",
+            "cameras": "Dire che cosa vedono e hanno rilevato le telecamere, e comandarle.",
+            "archive_read": "Leggere ad alta voce ciò che è salvato nell'assistente.",
+            "archive_edit": "Salvare, correggere e annullare a voce. Serve anche la lettura.",
+            "private_data": "Chi è in casa, bollette, contatti, documenti e simili.",
+            "internet": "Cercare su internet e leggere pagine."
+          }
+        }
+      },
+      "error": {
+        "no_board": "Nessun H-Buddy sta aspettando: avvia l'abbinamento dalla sua pagina, poi riprova.",
+        "wrong_code": "Il codice non corrisponde. Controllalo sulla pagina di H-Buddy.",
+        "too_many_attempts": "Troppi tentativi, o due schede con lo stesso codice: avvia di nuovo l'abbinamento dalla pagina di H-Buddy.",
+        "assistant_missing": "Questo assistente ora non è disponibile. Controlla la sua integrazione, o scegline un altro.",
+        "pipeline_missing": "Questa pipeline non esiste più. Scegline un'altra."
+      },
+      "abort": {
+        "already_configured": "Questo H-Buddy è già abbinato.",
+        "board_gone": "H-Buddy si è scollegato o il codice è scaduto: avvia di nuovo l'abbinamento dalla sua pagina.",
+        "not_loaded": "L'integrazione non è attiva: ricaricala e riprova.",
+        "paired_again": "Questo H-Buddy era già conosciuto: ha una chiave nuova e tiene le sue impostazioni."
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": { "connected": { "name": "Collegato" } },
+    "button": { "talk": { "name": "Parla" } },
+    "sensor": { "last_contact": { "name": "Ultimo contatto" } },
+    "switch": { "microphones": { "name": "Microfoni" } }
+  },
+  "exceptions": {
+    "access_denied": { "message": "Questa scheda non è abbinata." },
+    "agent_failed": { "message": "L'assistente non è riuscito a rispondere. Riprova tra poco." },
+    "agent_missing": { "message": "L'agente di conversazione di questa pipeline di Assist non c'è più. Scegline un altro in Assistenti vocali." },
+    "assistant_missing": { "message": "L'assistente scelto per questo H-Buddy non è disponibile. Controlla la sua integrazione, o scegline un altro nelle impostazioni di H-Buddy." },
+    "board_stalled": { "message": "H-Buddy non sta suonando." },
+    "button_busy": { "message": "H-Buddy è occupato: riprova tra poco." },
+    "button_muted": { "message": "I microfoni di H-Buddy sono spenti. Si riaccendono con Microfoni, dalla sua pagina o tenendo il tasto 3 secondi." },
+    "button_no_microphones": { "message": "H-Buddy non ha i microfoni collegati." },
+    "button_offline": { "message": "H-Buddy non è ancora pronto a rispondere: riprova tra poco." },
+    "button_refused": { "message": "H-Buddy adesso non può farlo." },
+    "conversation_busy": { "message": "L'assistente è ancora impegnato con un'altra domanda. Riprova tra poco." },
+    "internal_error": { "message": "Qualcosa non ha funzionato." },
+    "invalid_address": { "message": "Serve una fonte di Home Assistant o un indirizzo http o https." },
+    "invalid_answer": { "message": "La risposta dell'assistente non si può usare." },
+    "invalid_code": { "message": "Il codice è scaduto o è stato rifiutato: riprova." },
+    "invalid_message": { "message": "Messaggio non valido." },
+    "login_timeout": { "message": "Non ho ricevuto la chiave." },
+    "no_reply": { "message": "H-Buddy non ha risposto." },
+    "no_stt": { "message": "La pipeline di Assist di questo H-Buddy non ha il riconoscimento vocale. Aggiungilo in Assistenti vocali." },
+    "no_tts": { "message": "La pipeline di Assist di questo H-Buddy non ha la sintesi vocale. Aggiungila in Assistenti vocali." },
+    "not_by_voice": { "message": "Un altoparlante non può farlo da sé." },
+    "not_connected": { "message": "H-Buddy non è collegato." },
+    "nothing_to_play": { "message": "Non c'è ancora niente da mettere: scegli prima una radio o un brano da Home Assistant." },
+    "only_media_files": { "message": "Di Home Assistant si possono suonare solo i file multimediali." },
+    "outside_home": { "message": "H-Buddy funziona solo dalla rete di casa." },
+    "permissions_changed": { "message": "Le impostazioni di H-Buddy sono cambiate: chiedi di nuovo." },
+    "pipeline_missing": { "message": "La pipeline di Assist scelta per questo H-Buddy non esiste più. Scegline un'altra nelle sue impostazioni." },
+    "protocol": { "message": "Aggiorna il firmware o l'integrazione." },
+    "queue_empty": { "message": "Non c'è altro in coda." },
+    "queue_full": { "message": "La coda è piena." },
+    "service_unreachable": { "message": "L'assistente non si raggiunge. Riprova tra poco." },
+    "silence": { "message": "Non ho sentito nulla." },
+    "timeout": { "message": "Ci ho messo troppo. Se hai chiesto un'azione, controlla prima di ripeterla." },
+    "too_many_pairings": { "message": "Un'altra scheda si sta abbinando: riprova tra poco." },
+    "too_many_questions": { "message": "Troppe domande in un'ora: riprova più tardi." },
+    "transcription_failed": { "message": "Il riconoscimento vocale non ha funzionato. Riprova tra poco." },
+    "unsuitable_user": { "message": "L'utente di H-Buddy non va più bene: abbinalo di nuovo." },
+    "voice_unavailable": { "message": "Non riesco a preparare la voce." }
+  },
+  "issues": {
+    "assistant_missing": {
+      "title": "L'assistente di {speaker} non è disponibile",
+      "description": "{speaker} deve usare `{assistant}`, che adesso non c'è. Controlla che la sua integrazione sia installata e attiva, o scegli un altro assistente in Impostazioni → Dispositivi e servizi → H-Buddy. Fino ad allora l'altoparlante risponde con un errore: non passa mai da solo a un altro assistente."
+    },
+    "pipeline_missing": {
+      "title": "La pipeline di Assist di {speaker} non esiste più",
+      "description": "Scegli un'altra pipeline in Impostazioni → Dispositivi e servizi → H-Buddy, nelle impostazioni di {speaker}."
+    },
+    "no_stt": {
+      "title": "{speaker} non può capire la voce",
+      "description": "La pipeline di Assist di {speaker} non ha un riconoscimento vocale che funziona. Aggiungilo in Impostazioni → Assistenti vocali, o scegli un'altra pipeline nelle impostazioni di {speaker}."
+    },
+    "no_tts": {
+      "title": "{speaker} non può parlare",
+      "description": "La pipeline di Assist di {speaker} non ha una sintesi vocale che funziona. Aggiungila in Impostazioni → Assistenti vocali, o scegli un'altra pipeline nelle impostazioni di {speaker}."
+    }
+  }
+}

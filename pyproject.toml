@@ -1,0 +1,25 @@
+[tool.ruff]
+line-length = 125
+target-version = "py314"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["ASYNC", "B", "C4", "D", "E", "F", "I", "PLC", "PLE", "RET", "RUF", "SIM", "UP", "W"]
+# D1xx is checked by reading; D203/D213 are the opposite of the style in use; ASYNC109 and RUF006 do not fit Home Assistant.
+ignore = ["ASYNC109", "D100", "D105", "D107", "D203", "D213", "D400", "D401", "D415", "RUF001", "RUF002", "RUF003", "RUF012"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["ASYNC110", "ASYNC221", "D"]
+"tools/*" = ["D"]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+known-first-party = ["custom_components", "homeassistant"]
+combine-as-imports = true
+
+[tool.pytest.ini_options]
+addopts = "-p ha_prepare -p no:cacheprovider"
+asyncio_mode = "auto"
+pythonpath = [".", "tests", "tools"]
+testpaths = ["tests"]
+timeout = 60

@@ -1,0 +1,143 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up H-Buddy",
+        "description": "There is nothing to type here. After this, open H-Buddy in Devices & services and choose **Add speaker** to pair each H-Buddy with the code shown on its page."
+      }
+    },
+    "abort": {
+      "already_configured": "H-Buddy is already set up. Open it in Devices & services and choose Add speaker.",
+      "single_instance_allowed": "H-Buddy is already set up. Open it in Devices & services and choose Add speaker."
+    }
+  },
+  "config_subentries": {
+    "speaker": {
+      "entry_type": "Speaker",
+      "initiate_flow": {
+        "user": "Add speaker",
+        "reconfigure": "Change speaker"
+      },
+      "step": {
+        "user": {
+          "title": "Pair an H-Buddy",
+          "description": "Open the page of H-Buddy, type the address of this Home Assistant, start the pairing and enter here the code it shows. The code is valid for 5 minutes.",
+          "data": { "code": "6-digit code" },
+          "data_description": { "code": "Shown on the page of H-Buddy after you start the pairing. Spaces do not matter." }
+        },
+        "assistant": {
+          "title": "Name and assistant",
+          "description": "Choose who answers. Everything said after the wake word goes to this assistant.",
+          "data": { "name": "Name", "assistant": "Assistant" },
+          "data_description": {
+            "name": "The name of the device in Home Assistant, for example H-Buddy kitchen.",
+            "assistant": "Assist comes with Home Assistant. Others appear here when their integration supports H-Buddy."
+          }
+        },
+        "pipeline": {
+          "title": "Assist pipeline",
+          "description": "**Anyone in the room can use what Assist can control.** H-Buddy does not recognise who is speaking, and Assist carries out commands without asking for a confirmation. Check the list in Settings → Voice assistants → Expose.",
+          "data": { "pipeline": "Pipeline" },
+          "data_description": { "pipeline": "It needs speech-to-text and text-to-speech. Preferred follows the choice made in Settings → Voice assistants." }
+        },
+        "permissions": {
+          "title": "Permissions",
+          "description": "**{speaker}**, with {assistant}.\n\n**Anyone in the room can use what you leave on.** H-Buddy does not recognise who is speaking. Changes apply at once, even while it is connected.",
+          "data": {
+            "commands": "Commands",
+            "cameras": "Cameras",
+            "archive_read": "Archive: read",
+            "archive_edit": "Archive: edit",
+            "private_data": "Private data aloud",
+            "internet": "Internet search"
+          },
+          "data_description": {
+            "commands": "Control the home: lights, but also doors, locks, alarm, scenes and scripts, as far as the assistant allows it.",
+            "cameras": "Say what the cameras see and have detected, and control them.",
+            "archive_read": "Read aloud what has been saved in the assistant.",
+            "archive_edit": "Save, correct and undo by voice. It needs reading too.",
+            "private_data": "Who is at home, bills, contacts, documents and the like.",
+            "internet": "Search the internet and read pages."
+          }
+        }
+      },
+      "error": {
+        "no_board": "No H-Buddy is waiting: start the pairing on its page, then try again.",
+        "wrong_code": "The code does not match. Check it on the page of H-Buddy.",
+        "too_many_attempts": "Too many attempts, or two boards with the same code: start the pairing again on the page of H-Buddy.",
+        "assistant_missing": "This assistant is not available now. Check its integration, or choose another one.",
+        "pipeline_missing": "This pipeline no longer exists. Choose another one."
+      },
+      "abort": {
+        "already_configured": "This H-Buddy is already paired.",
+        "board_gone": "H-Buddy has disconnected or its code has expired: start the pairing again on its page.",
+        "not_loaded": "The integration is not active: reload it and try again.",
+        "paired_again": "This H-Buddy was already known: it has a new key and keeps its settings."
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": { "connected": { "name": "Connected" } },
+    "button": { "talk": { "name": "Talk" } },
+    "sensor": { "last_contact": { "name": "Last contact" } },
+    "switch": { "microphones": { "name": "Microphones" } }
+  },
+  "exceptions": {
+    "access_denied": { "message": "This board is not paired." },
+    "agent_failed": { "message": "The assistant could not answer. Try again in a moment." },
+    "agent_missing": { "message": "The conversation agent of this Assist pipeline is no longer there. Choose another one in Voice assistants." },
+    "assistant_missing": { "message": "The assistant chosen for this H-Buddy is not available. Check its integration, or choose another one in the settings of H-Buddy." },
+    "board_stalled": { "message": "H-Buddy is not playing." },
+    "button_busy": { "message": "H-Buddy is busy: try again in a moment." },
+    "button_muted": { "message": "The microphones of H-Buddy are off. Turn them on with Microphones, on its page, or by holding the button for 3 seconds." },
+    "button_no_microphones": { "message": "H-Buddy has no microphones connected." },
+    "button_offline": { "message": "H-Buddy is not ready to answer yet: try again in a moment." },
+    "button_refused": { "message": "H-Buddy cannot do that now." },
+    "conversation_busy": { "message": "The assistant is still busy with another question. Try again in a moment." },
+    "internal_error": { "message": "Something went wrong." },
+    "invalid_address": { "message": "A source of Home Assistant or an http or https address is needed." },
+    "invalid_answer": { "message": "The answer of the assistant cannot be used." },
+    "invalid_code": { "message": "The code has expired or was refused: try again." },
+    "invalid_message": { "message": "Invalid message." },
+    "login_timeout": { "message": "The key did not arrive." },
+    "no_reply": { "message": "H-Buddy did not reply." },
+    "no_stt": { "message": "The Assist pipeline of this H-Buddy has no speech-to-text. Add it in Voice assistants." },
+    "no_tts": { "message": "The Assist pipeline of this H-Buddy has no text-to-speech. Add it in Voice assistants." },
+    "not_by_voice": { "message": "A speaker cannot do this by itself." },
+    "not_connected": { "message": "H-Buddy is not connected." },
+    "nothing_to_play": { "message": "There is nothing to play yet: first choose a radio or a track in Home Assistant." },
+    "only_media_files": { "message": "Of Home Assistant only media files can be played." },
+    "outside_home": { "message": "H-Buddy works only from the home network." },
+    "permissions_changed": { "message": "The settings of H-Buddy have changed: ask again." },
+    "pipeline_missing": { "message": "The Assist pipeline chosen for this H-Buddy no longer exists. Choose another one in its settings." },
+    "protocol": { "message": "Update the firmware or the integration." },
+    "queue_empty": { "message": "There is nothing else in the queue." },
+    "queue_full": { "message": "The queue is full." },
+    "service_unreachable": { "message": "The assistant cannot be reached. Try again in a moment." },
+    "silence": { "message": "I did not hear anything." },
+    "timeout": { "message": "It took too long. If you asked for an action, check it before you repeat it." },
+    "too_many_pairings": { "message": "Another board is being paired: try again in a moment." },
+    "too_many_questions": { "message": "Too many questions in an hour: try again later." },
+    "transcription_failed": { "message": "The speech-to-text did not work. Try again in a moment." },
+    "unsuitable_user": { "message": "The user of H-Buddy is not right any more: pair it again." },
+    "voice_unavailable": { "message": "The voice cannot be prepared." }
+  },
+  "issues": {
+    "assistant_missing": {
+      "title": "The assistant of {speaker} is not available",
+      "description": "{speaker} is set to use `{assistant}`, which is not there now. Check that its integration is installed and active, or choose another assistant in Settings → Devices & services → H-Buddy. Until then the speaker answers with an error: it never switches to another assistant by itself."
+    },
+    "pipeline_missing": {
+      "title": "The Assist pipeline of {speaker} no longer exists",
+      "description": "Choose another pipeline in Settings → Devices & services → H-Buddy, in the settings of {speaker}."
+    },
+    "no_stt": {
+      "title": "{speaker} cannot understand speech",
+      "description": "The Assist pipeline of {speaker} has no working speech-to-text. Add one in Settings → Voice assistants, or choose another pipeline in the settings of {speaker}."
+    },
+    "no_tts": {
+      "title": "{speaker} cannot speak",
+      "description": "The Assist pipeline of {speaker} has no working text-to-speech. Add one in Settings → Voice assistants, or choose another pipeline in the settings of {speaker}."
+    }
+  }
+}

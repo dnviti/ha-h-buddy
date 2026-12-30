@@ -1,0 +1,20 @@
+# The test plugin follows an older Home Assistant and pins it: install with
+#   uv pip install -r requirements_test.txt --override requirements_test.txt
+homeassistant==2026.12.4
+pytest-homeassistant-custom-component==0.13.375
+aiohasupervisor==0.11.0
+fnv-hash-fast==2.0.3
+gazetteer-matcher==1.1.0
+ha-ffmpeg==3.2.2
+hassil==3.13.1
+home-assistant-intents==2026.12.1
+mutagen==1.48.1
+numpy==2.3.2
+paho-mqtt==2.1.0
+psutil-home-assistant==0.0.1
+pymicro-vad==1.0.1
+pyspeex-noise==1.0.2
+PyTurboJPEG==1.8.3
+ruff==0.17.8
+SQLAlchemy==2.1.9
+zeroconf==0.154.0
