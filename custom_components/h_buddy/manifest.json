@@ -1,6 +1,7 @@
 {
   "domain": "h_buddy",
   "name": "H-Buddy",
+  "categories": ["ai_voice.voice_assistants", "media_entertainment.speakers_audio"],
   "codeowners": ["@dnviti"],
   "config_flow": true,
   "dependencies": ["assist_pipeline", "ffmpeg", "http", "media_source"],
