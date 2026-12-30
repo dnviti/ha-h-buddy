@@ -1,3 +1,5 @@
+<img src="custom_components/h_buddy/brand/icon.png" alt="" width="96">
+
 # H-Buddy for Home Assistant
 
 This integration connects [H-Buddy](https://github.com/dnviti/h-buddy), an open-source smart speaker you can build yourself, to Home Assistant. You talk to H-Buddy, and the assistant you choose answers.

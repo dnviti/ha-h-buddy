@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- New icon.
+
 ## 0.1.1
 
 - Documentation: the trusted proxies are set in Settings → System → Network, not in `configuration.yaml`.

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>H-Buddy</title>
+  <g id="H-Buddy">
+    <path id="Base" d="M4 308 L4 320 C4 332 6 346 10 358 C36 436 136 484 256 484 C376 484 476 436 502 358 C506 346 508 332 508 320 L508 308 Z" fill="#4b6075"/>
+    <path id="Base_-_shade" data-name="Base - shade" d="M256 484 L256 308 L508 308 L508 320 C508 332 506 346 502 358 C476 436 376 484 256 484 Z" fill="#3e5164"/>
+    <path id="Fabric" d="M4 308 C4 198 52 106 122 58 C156 34.686 206 28 256 28 C306 28 356 34.686 390 58 C460 106 508 198 508 308 C486 380 382 422 256 422 C130 422 26 380 4 308 Z" fill="#94aabd"/>
+    <path id="Fabric_-_shade" data-name="Fabric - shade" d="M256 422 L256 28 C306 28 356 34.686 390 58 C460 106 508 198 508 308 C486 380 382 422 256 422 Z" fill="#7b92a8"/>
+    <ellipse id="Stitch_1.1" data-name="Stitch 1.1" cx="96.41" cy="187.847" rx="5.522" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_1.2" data-name="Stitch 1.2" cx="130.868" cy="205.739" rx="7.445" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_1.3" data-name="Stitch 1.3" cx="176.261" cy="218.613" rx="8.753" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_1.4" data-name="Stitch 1.4" cx="228.623" cy="225.345" rx="9.416" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_1.5" data-name="Stitch 1.5" cx="283.377" cy="225.345" rx="9.416" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_1.6" data-name="Stitch 1.6" cx="335.739" cy="218.613" rx="8.752" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_1.7" data-name="Stitch 1.7" cx="381.132" cy="205.739" rx="7.444" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_1.8" data-name="Stitch 1.8" cx="415.59" cy="187.847" rx="5.522" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_2.1" data-name="Stitch 2.1" cx="61.244" cy="215.185" rx="4.331" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_2.2" data-name="Stitch 2.2" cx="92.76" cy="237.001" rx="6.558" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_2.3" data-name="Stitch 2.3" cx="138.541" cy="254.107" rx="8.177" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_2.4" data-name="Stitch 2.4" cx="194.587" cy="265.008" rx="9.166" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_2.5" data-name="Stitch 2.5" cx="256" cy="268.75" rx="9.5" ry="8" fill="#7f95a9"/>
+    <path id="Stitch_2.5_-_shade" data-name="Stitch 2.5 - shade" d="M256 260.75 C255.999 260.75 255.999 260.75 256 260.75 C261.247 260.75 265.5 264.332 265.5 268.75 C265.5 273.168 261.247 276.75 256 276.75 Z" fill="#687f95"/>
+    <ellipse id="Stitch_2.6" data-name="Stitch 2.6" cx="317.413" cy="265.008" rx="9.166" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_2.7" data-name="Stitch 2.7" cx="373.459" cy="254.107" rx="8.177" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_2.8" data-name="Stitch 2.8" cx="419.24" cy="237.001" rx="6.559" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_2.9" data-name="Stitch 2.9" cx="450.756" cy="215.185" rx="4.331" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_3.1" data-name="Stitch 3.1" cx="58.315" cy="265.294" rx="5.522" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_3.2" data-name="Stitch 3.2" cx="100.998" cy="286.756" rx="7.444" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_3.3" data-name="Stitch 3.3" cx="157.227" cy="302.2" rx="8.752" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_3.4" data-name="Stitch 3.4" cx="222.088" cy="310.274" rx="9.416" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_3.5" data-name="Stitch 3.5" cx="289.912" cy="310.274" rx="9.417" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_3.6" data-name="Stitch 3.6" cx="354.773" cy="302.2" rx="8.752" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_3.7" data-name="Stitch 3.7" cx="411.002" cy="286.756" rx="7.444" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_3.8" data-name="Stitch 3.8" cx="453.685" cy="265.294" rx="5.522" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_4.1" data-name="Stitch 4.1" cx="30.585" cy="290.566" rx="4.331" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_4.2" data-name="Stitch 4.2" cx="67.062" cy="316.341" rx="6.559" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_4.3" data-name="Stitch 4.3" cx="120.05" cy="336.55" rx="8.177" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_4.4" data-name="Stitch 4.4" cx="184.919" cy="349.428" rx="9.167" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_4.5" data-name="Stitch 4.5" cx="256" cy="353.85" rx="9.5" ry="8" fill="#7f95a9"/>
+    <path id="Stitch_4.5_-_shade" data-name="Stitch 4.5 - shade" d="M256 345.85 C255.999 345.85 255.999 345.85 256 345.85 C261.247 345.85 265.5 349.432 265.5 353.85 C265.5 358.268 261.247 361.85 256 361.85 Z" fill="#687f95"/>
+    <ellipse id="Stitch_4.6" data-name="Stitch 4.6" cx="327.081" cy="349.428" rx="9.166" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_4.7" data-name="Stitch 4.7" cx="391.95" cy="336.55" rx="8.177" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_4.8" data-name="Stitch 4.8" cx="444.938" cy="316.341" rx="6.559" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_4.9" data-name="Stitch 4.9" cx="481.415" cy="290.566" rx="4.331" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_5.1" data-name="Stitch 5.1" cx="40.065" cy="342.741" rx="5.522" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_5.2" data-name="Stitch 5.2" cx="86.688" cy="367.774" rx="7.445" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_5.3" data-name="Stitch 5.3" cx="148.108" cy="385.786" rx="8.752" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_5.4" data-name="Stitch 5.4" cx="218.957" cy="395.203" rx="9.416" ry="8" fill="#7f95a9"/>
+    <ellipse id="Stitch_5.5" data-name="Stitch 5.5" cx="293.043" cy="395.203" rx="9.416" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_5.6" data-name="Stitch 5.6" cx="363.892" cy="385.786" rx="8.752" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_5.7" data-name="Stitch 5.7" cx="425.312" cy="367.774" rx="7.444" ry="8" fill="#687f95"/>
+    <ellipse id="Stitch_5.8" data-name="Stitch 5.8" cx="471.935" cy="342.741" rx="5.523" ry="8" fill="#687f95"/>
+    <ellipse id="Top_disc" data-name="Top disc" cx="256" cy="120" rx="160" ry="72" fill="#f7fafc"/>
+    <path id="Top_disc_-_shade" data-name="Top disc - shade" d="M256 48 C255.994 48 255.994 48 256 48 C344.366 48 416 80.235 416 120 C416 159.765 344.366 192 256 192 Z" fill="#e1e9ef"/>
+    <path id="Light_ring" data-name="Light ring" d="M256 83 C303.496 83 342 99.565 342 120 C342 140.435 303.496 157 256 157 C208.504 157 170 140.435 170 120 C170 99.565 208.504 83 256 83 Z M256 102 C285.823 102 310 110.059 310 120 C310 129.941 285.823 138 256 138 C226.177 138 202 129.941 202 120 C202 110.059 226.177 102 256 102 Z" fill="#16a3e8" fill-rule="evenodd"/>
+  </g>
+</svg>
