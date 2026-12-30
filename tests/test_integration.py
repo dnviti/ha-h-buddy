@@ -78,10 +78,8 @@ async def test_diagnostics(hass, entry, board, speaker_user, new_board):
         assert private not in text
 
 
-async def test_the_diagnostics_file(hass, entry, board, backend, speaker_user, hass_client):
+async def test_the_diagnostics_file(hass, core_pages, entry, board, backend, speaker_user, hass_client):
     """The whole file: Home Assistant adds the repair issues to it."""
-    assert await async_setup_component(hass, "diagnostics", {})
-    await hass.async_block_till_done()
     backend.available = False
     assert (await board.ask("hello")).error == "configuration_missing"
     response = await (await hass_client()).get(f"/api/diagnostics/config_entry/{entry.entry_id}")

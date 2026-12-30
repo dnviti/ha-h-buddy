@@ -52,6 +52,16 @@ async def backend(hass: HomeAssistant) -> FakeBackend:
 
 
 @pytest.fixture
+async def core_pages(hass: HomeAssistant) -> None:
+    """Pages of Home Assistant that a test opens. Ask for this before `board`.
+
+    Two pytest plugins offer `aiohttp_client`, and with one of them nothing can be registered once a client has started.
+    """
+    for component in ("homeassistant", "config", "diagnostics", "websocket_api"):
+        assert await async_setup_component(hass, component, {})
+
+
+@pytest.fixture
 def expected_lingering_timers(request: pytest.FixtureRequest) -> bool:
     """aiohttp arms the ping again when the other side closes: it fires once and does nothing."""
     return not {"board", "new_board"}.isdisjoint(request.fixturenames)

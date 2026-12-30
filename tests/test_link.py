@@ -189,7 +189,7 @@ async def test_wrong_key(board, what, caplog):
 
 
 @pytest.mark.parametrize("how", ["speaker", "device"])
-async def test_revoked_while_connected(hass, hass_ws_client, entry, board, backend, speaker_user, how):
+async def test_revoked_while_connected(hass, core_pages, hass_ws_client, entry, board, backend, speaker_user, how):
     backend.hold = {"ask"}
     await board.write("hello")
     await board.listen(until="thinking")
@@ -200,7 +200,6 @@ async def test_revoked_while_connected(hass, hass_ws_client, entry, board, backe
     if how == "speaker":
         hass.config_entries.async_remove_subentry(entry, entry.runtime_data.paired[board.id].subentry_id)
     else:
-        assert await async_setup_component(hass, "config", {})
         client = await hass_ws_client(hass)
         await client.send_json_auto_id({"type": "config/device_registry/remove", "device_id": device.id})
         assert (await client.receive_json())["success"]
