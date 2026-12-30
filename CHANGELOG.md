@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Documentation: the trusted proxies are set in Settings → System → Network, not in `configuration.yaml`.
+
 ## 0.1.0
 
 First public version, for the H-Buddy firmware 0.5.0 (protocol 2).

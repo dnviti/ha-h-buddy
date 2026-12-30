@@ -71,14 +71,7 @@ H-Buddy always verifies the certificate, so a self-signed one does not work. Hom
 
 **The address must lead to Home Assistant without leaving your home.** If you use a domain name, your router or DNS server must resolve it to the local address inside your home. Home Assistant Cloud addresses and tunnels do not work, because the connection arrives from outside.
 
-**Behind a reverse proxy, Home Assistant must see the real address of the board.** Forward WebSocket connections and tell Home Assistant which proxy to trust. For example, in `configuration.yaml`:
-
-```yaml
-http:
-  use_x_forwarded_for: true
-  trusted_proxies:
-    - 192.0.2.10 # the address of your proxy
-```
+**Behind a reverse proxy, Home Assistant must see the real address of the board.** Forward WebSocket connections, and add the address of your proxy to the trusted proxies in **Settings → System → Network**. Home Assistant imports the `http:` section of `configuration.yaml` only once: changes made there later do nothing.
 
 If the proxy is not trusted, Home Assistant refuses its requests and writes it in the log. If the proxy does not send the address of the board at all, every connection seems to come from the proxy: H-Buddy can no longer tell your home from the internet.
 
